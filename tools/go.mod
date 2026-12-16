@@ -82,7 +82,7 @@ require (
 	github.com/t33n-software/git-governance v1.0.2-0.20260823095005-eb9df9c719b7 // indirect
 	github.com/t33n-software/go-quality-authority v0.0.0-20261001093002-08f2d7c224e7 // indirect
 	github.com/t33n-software/license-hub v1.0.0 // indirect
-	github.com/t33n-software/repository-governance v1.2.0 // indirect
+	github.com/t33n-software/repository-governance v1.3.0 // indirect
 	github.com/tidwall/jsonc v0.3.3 // indirect
 	github.com/urfave/cli/v3 v3.14.0 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
