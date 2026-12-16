@@ -171,8 +171,8 @@ github.com/t33n-software/go-quality-authority v0.0.0-20261001093002-08f2d7c224e7
 github.com/t33n-software/go-quality-authority v0.0.0-20261001093002-08f2d7c224e7/go.mod h1:Gev07liQdrTdfFAgZ0u1047VRBJ9EZo2te+Djan6VeM=
 github.com/t33n-software/license-hub v1.0.0 h1:RrAGTNm/iCzmRFRwR2VHwnyN/QihciWKp633qH2FKTA=
 github.com/t33n-software/license-hub v1.0.0/go.mod h1:iTqnCEFytqQNDagfEZIYm0s/I+GJDurn9CwGxgwOqSg=
-github.com/t33n-software/repository-governance v1.2.0 h1:/DKmxYecn3zwB7QfHIbLNNaVaxu7yn/LrUQOJl1KRL4=
-github.com/t33n-software/repository-governance v1.2.0/go.mod h1:+v/E4Ltv4l1GhZzldgyViXiMWtpXRGlVLZ53hB13OCk=
+github.com/t33n-software/repository-governance v1.3.0 h1:mgXHy7LQ0vX/ehtipqpSqWfM14UiOOgFzCf+EJmTdEc=
+github.com/t33n-software/repository-governance v1.3.0/go.mod h1:+v/E4Ltv4l1GhZzldgyViXiMWtpXRGlVLZ53hB13OCk=
 github.com/tidwall/jsonc v0.3.3 h1:RVQqL3xFfDkKKXIDsrBiVQiEpBtxoKbmMXONb2H/y2w=
 github.com/tidwall/jsonc v0.3.3/go.mod h1:dw+3CIxqHi+t8eFSpzzMlcVYxKp08UP5CD8/uSFCyJE=
 github.com/urfave/cli/v3 v3.14.0 h1:a8414NQlHJs0c/iBsulKLzlES0n/lEAskbL2LKpU4/s=
