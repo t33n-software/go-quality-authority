@@ -1,6 +1,6 @@
 module github.com/t33n-software/go-quality-authority/tools
 
-go 1.27.3
+go 1.27.5
 
 tool (
 	github.com/evilmartians/lefthook/v2
