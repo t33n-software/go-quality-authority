@@ -46,9 +46,15 @@
     },
     {
       "name": "provision-canonical",
-      "module": "github.com/t33n-software/repository-governance",
-      "package": "github.com/t33n-software/repository-governance/cmd/provision-canonical",
+      "module": "github.com/t33n-software/repository-governance/v2",
+      "package": "github.com/t33n-software/repository-governance/v2/cmd/provision-canonical",
       "purpose": "canonical file family provisioning CLI for the governed tenant surfaces"
+    },
+    {
+      "name": "verify-canonical",
+      "module": "github.com/t33n-software/repository-governance/v2",
+      "package": "github.com/t33n-software/repository-governance/v2/cmd/verify-canonical",
+      "purpose": "canonical bindings verification CLI proving the governed tenant surfaces fail-closed"
     }
   ]
 }
